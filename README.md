@@ -9,12 +9,14 @@ again if information is missing.
     plan → search → extract → write → review → END
              ↑                           │
              └──────── missing info ─────┘
-## Steps
-1.Plan-Creates web search queries 
-2. Search-Fetches web pages with Tavily 
-3. Extract-Picks out facts and their links 
-4. Write-Writes the report 
-5. Review-Checks for missing information 
+
+| Step | What it does |
+|---|---|
+| Plan | Creates web search queries |
+| Search | Fetches web pages with Tavily |
+| Extract | Picks out facts and their links |
+| Write | Writes the report |
+| Review | Checks for missing information |
 
 ## Tech stack
 - Python
